@@ -4,6 +4,7 @@ Here will be a list of plugins I'm using in various environments:
 
 * [All Autocomplete](https://marketplace.visualstudio.com/items?itemName=Atishay-Jain.All-Autocomplete)
 * [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
+* [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
 * [Docker](https://marketplace.visualstudio.com/items?itemName=PeterJausovec.vscode-docker)
 * [elm](https://marketplace.visualstudio.com/items?itemName=sbrink.elm)
 * [Markdown PDF](https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf)
