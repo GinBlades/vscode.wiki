@@ -1,1 +1,1 @@
-Welcome to the vscode wiki!
+* [Extensions](https://github.com/GinBlades/vscode/wiki/Extensions)
