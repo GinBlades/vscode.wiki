@@ -7,6 +7,7 @@ Here will be a list of plugins I'm using in various environments:
 * [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
 * [Docker](https://marketplace.visualstudio.com/items?itemName=PeterJausovec.vscode-docker)
 * [elm](https://marketplace.visualstudio.com/items?itemName=sbrink.elm)
+* [Excel Viewer](https://marketplace.visualstudio.com/items?itemName=GrapeCity.gc-excelviewer)
 * [Markdown PDF](https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf)
 * [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
 * [Ruby](https://marketplace.visualstudio.com/items?itemName=rebornix.Ruby)
