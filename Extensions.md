@@ -11,4 +11,7 @@ Here will be a list of plugins I'm using in various environments:
 * [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
 * [Ruby](https://marketplace.visualstudio.com/items?itemName=rebornix.Ruby)
 * [Ruby Haml](https://marketplace.visualstudio.com/items?itemName=vayan.haml)
+* [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
+* [Slim](https://marketplace.visualstudio.com/items?itemName=sianglim.slim)
+* [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
 * [Vim](https://marketplace.visualstudio.com/items?itemName=vscodevim.vim)
